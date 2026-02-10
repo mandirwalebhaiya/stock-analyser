@@ -23,5 +23,9 @@
     "eslint-config-next": "16.1.6",
     "tailwindcss": "^4",
     "typescript": "^5"
-  }
+  },
+  "description": "A modern, production-ready SaaS web application for analyzing Indian stocks and consulting with SEBI-registered experts. Built with **Next.js 16** + **TypeScript** + **Tailwind CSS**.",
+  "main": "index.js",
+  "author": "",
+  "license": "ISC"
 }
